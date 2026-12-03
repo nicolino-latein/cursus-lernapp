@@ -1,0 +1,5 @@
+Cursus 3.0
+Alle Dateien gemeinsam in einem HTTPS-Webhosting veröffentlichen.
+GitHub Pages: Repository erstellen, Dateien aus diesem ZIP ins Hauptverzeichnis hochladen, Settings > Pages > Deploy from a branch > main / root > Save. Das Repository und die Vokabeln sind bei öffentlichem Hosting öffentlich sichtbar. Nur mit entsprechender Berechtigung veröffentlichen.
+iPhone: veröffentlichte URL in Safari öffnen, Teilen > Zum Home-Bildschirm. Android: Chrome-Menü > Zum Startbildschirm hinzufügen bzw. App installieren.
+Offline nach erfolgreichem Erstaufruf und Cache-Installation. Profile bleiben lokal im Browser; keine Synchronisierung.
